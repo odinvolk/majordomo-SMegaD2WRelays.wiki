@@ -17,4 +17,4 @@ MegaD-2W - 2 симисторных выхода 220В. Максимальный
 
 MegaD-2RW - 2 релейных выхода 0-250В. Максимальный ток 10А / 2300Вт (на порт)
 
-![ggggggg](http://rty.png)
+![](https://connect.smartliving.ru/cms/data_images/1953_image.png)
